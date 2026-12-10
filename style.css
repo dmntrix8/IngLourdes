@@ -528,7 +528,7 @@ body {
     .content .left{ width: 100%; padding-left: 0; }
     .content .right{ width: 100%; }
 
-    .title{ font-size: clamp(2rem, 9.4vw, 2.9rem); }
+    .title{ font-size: min(8vw, 3.2rem); }
     .title .happy, .title .birthday{
         text-shadow: 3px 3px var(--color-black),
                     -3px 3px var(--color-black),
@@ -536,8 +536,8 @@ body {
                     -3px -3px var(--color-black),
                     3px 6px 0 var(--color-black);
     }
-    .title .hat{ right: calc(50% - 7.2em); }
-    .title .hat img{ width: clamp(60px, 19vw, 90px); }
+    .title .hat{ right: calc(50% - 3.4em); top: -1.7em !important; }
+    .title .hat img{ width: 2.2em; }
 
     .date__of__birth{ margin-top: 14px; }
     .date__of__birth span{ font-size: 1rem; margin: 0 10px; }
